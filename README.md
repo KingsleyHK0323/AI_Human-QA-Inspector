@@ -7,6 +7,11 @@ After inspecting the product, it outputs findings in this exact order:
 2. Potential Issue Remediation Plans
 3. High-Potential Extension Ideas
 
+# Links
+
+https://github.dev/KingsleyHK0323/AI_Human-QA-Inspector
+https://gitingest.com/KingsleyHK0323/AI_Human-QA-Inspector
+
 ## Structure
 
 ```text
