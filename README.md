@@ -9,8 +9,8 @@ After inspecting the product, it outputs findings in this exact order:
 
 # Links
 
-https://github.dev/KingsleyHK0323/AI_Human-QA-Inspector
-https://gitingest.com/KingsleyHK0323/AI_Human-QA-Inspector
+1. https://github.dev/KingsleyHK0323/AI_Human-QA-Inspector
+2. https://gitingest.com/KingsleyHK0323/AI_Human-QA-Inspector
 
 ## Structure
 
