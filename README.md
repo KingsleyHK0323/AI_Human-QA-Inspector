@@ -26,7 +26,7 @@ Place the `human-qa-inspector` directory into your Codex skills location (refer 
 
 ## Author
 
-- **Creator**: `@KingsleyHK0323`
+- **Creator**: `github.com/KingsleyHK0323`
 
 ## License
 
